@@ -1,0 +1,187 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>RealAICoach LLC | AI-Powered Coaching, Built on Multiple AI Models</title>
+<meta name="description" content="RealAICoach LLC is an AI-powered SaaS company founded in January 2026 in San Antonio, Texas. One Ecosystem. Multiple AI Models. 100+ Specialized Agents. Limitless Possibilities.">
+<style>
+:root{--navy:#0b2239;--navy2:#10304f;--gold:#c9a227;--gold2:#e3c35c;--ink:#16232e;--muted:#5a6b78;--bg:#ffffff;--soft:#f4f6f8;--line:#dfe6ec}
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{font-family:"Segoe UI",Helvetica,Arial,sans-serif;color:var(--ink);line-height:1.65;background:var(--bg)}
+a{color:inherit;text-decoration:none}
+.wrap{max-width:1140px;margin:0 auto;padding:0 24px}
+header{position:sticky;top:0;background:rgba(11,34,57,.97);color:#fff;z-index:10;border-bottom:3px solid var(--gold)}
+.nav{display:flex;align-items:center;justify-content:space-between;padding:16px 24px;max-width:1140px;margin:0 auto}
+.brand{font-size:1.45rem;font-weight:800;letter-spacing:.2px}
+.brand span{color:var(--gold2)}
+.brand small{display:block;font-size:.62rem;font-weight:600;letter-spacing:3px;text-transform:uppercase;color:#b9c9d6}
+nav.links{display:flex;gap:28px;font-size:.95rem;font-weight:600}
+nav.links a{color:#dbe6ef}
+nav.links a:hover{color:var(--gold2)}
+.hero{background:linear-gradient(135deg,var(--navy) 0%,var(--navy2) 70%,#16406a 100%);color:#fff;padding:96px 0 84px}
+.eyebrow{color:var(--gold2);font-weight:700;letter-spacing:3px;text-transform:uppercase;font-size:.8rem;margin-bottom:18px}
+.hero h1{font-size:3rem;line-height:1.15;max-width:820px;font-weight:800}
+.hero h1 em{color:var(--gold2);font-style:normal}
+.hero p{margin-top:22px;font-size:1.18rem;color:#d3e0ea;max-width:720px}
+.tagline{margin-top:34px;padding-top:24px;border-top:1px solid rgba(255,255,255,.25);font-size:1.05rem;font-weight:700;letter-spacing:.4px}
+.tagline b{color:var(--gold2)}
+.cta{margin-top:36px;display:flex;gap:16px;flex-wrap:wrap}
+.btn{display:inline-block;padding:14px 30px;border-radius:6px;font-weight:700;font-size:1rem}
+.btn-gold{background:var(--gold);color:var(--navy)}
+.btn-gold:hover{background:var(--gold2)}
+.btn-ghost{border:2px solid #8fa9bd;color:#fff}
+.btn-ghost:hover{border-color:#fff}
+section{padding:84px 0}
+section.soft{background:var(--soft)}
+.kicker{color:var(--gold);font-weight:800;letter-spacing:3px;text-transform:uppercase;font-size:.78rem;margin-bottom:12px}
+h2{font-size:2.15rem;line-height:1.25;color:var(--navy);max-width:760px}
+.lead{margin-top:16px;font-size:1.1rem;color:var(--muted);max-width:760px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:24px;margin-top:44px}
+.card{background:#fff;border:1px solid var(--line);border-top:4px solid var(--gold);border-radius:8px;padding:30px 26px}
+.card h3{color:var(--navy);font-size:1.15rem;margin-bottom:10px}
+.card p{color:var(--muted);font-size:.98rem}
+.steps{counter-reset:step;margin-top:44px;display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:24px}
+.step{background:var(--navy);color:#e6eef5;border-radius:8px;padding:28px 24px}
+.step::before{counter-increment:step;content:counter(step,decimal-leading-zero);display:block;color:var(--gold2);font-weight:800;font-size:1.5rem;margin-bottom:12px}
+.step h3{color:#fff;font-size:1.05rem;margin-bottom:8px}
+.step p{font-size:.95rem;color:#c3d3e0}
+.split{display:grid;grid-template-columns:1fr 1fr;gap:56px;align-items:start}
+.founder{background:var(--navy);color:#e6eef5}
+.founder h2{color:#fff}
+.founder .lead{color:#c3d3e0}
+.cred{margin-top:28px;display:flex;flex-wrap:wrap;gap:10px}
+.cred span{border:1px solid #47637c;border-radius:999px;padding:7px 16px;font-size:.88rem;font-weight:600;color:#dbe6ef}
+.role{border-left:4px solid var(--gold);padding:6px 0 6px 20px}
+.role h3{color:var(--navy);margin-bottom:6px}
+.role p{color:var(--muted);font-size:.98rem}
+.note{margin-top:36px;background:#fdf6e0;border:1px solid #ecd98f;border-radius:8px;padding:20px 24px;color:#5c4d10}
+.contact-box{background:var(--soft);border:1px solid var(--line);border-radius:10px;padding:40px;margin-top:40px}
+.contact-box p{color:var(--muted);margin-bottom:22px;max-width:640px}
+footer{background:var(--navy);color:#b9c9d6;padding:44px 0;font-size:.92rem}
+footer .wrap{display:flex;justify-content:space-between;gap:24px;flex-wrap:wrap}
+footer b{color:#fff}
+@media(max-width:820px){.split{grid-template-columns:1fr}nav.links{display:none}.hero h1{font-size:2.2rem}section{padding:60px 0}}
+</style>
+</head>
+<body>
+<header>
+  <div class="nav">
+    <div class="brand">Real<span>AI</span>Coach<small>LLC &middot; San Antonio, Texas</small></div>
+    <nav class="links">
+      <a href="#product">Product</a><a href="#how">How It Works</a><a href="#about">About</a><a href="#founder">Founder</a><a href="#roles">Future Roles</a><a href="#contact">Contact</a>
+    </nav>
+  </div>
+</header>
+
+<div class="hero">
+  <div class="wrap">
+    <div class="eyebrow">AI-Powered SaaS &middot; Founded January 2026</div>
+    <h1>Coaching that is personal, practical, and <em>available when it is needed.</em></h1>
+    <p>RealAICoach LLC is building an AI-powered ecosystem that brings together multiple AI models, specialized AI agents, and intelligent automation, so one person gets the guidance of a whole team.</p>
+    <div class="tagline">One Ecosystem. Multiple AI Models. <b>100+ Specialized Agents.</b> Limitless Possibilities.</div>
+    <div class="cta">
+      <a class="btn btn-gold" href="#product">Explore the Product</a>
+      <a class="btn btn-ghost" href="https://www.linkedin.com/company/realaicoach/" target="_blank" rel="noopener">Follow on LinkedIn</a>
+    </div>
+  </div>
+</div>
+
+<section id="product">
+  <div class="wrap">
+    <div class="kicker">Our First Product</div>
+    <h2>The /apply workflow: a team of agents on a single job application</h2>
+    <p class="lead">Applying for a job well is skilled work. Our first workflow puts specialized AI agents on that work, each one doing the part it does best, with quality checks at every step.</p>
+    <div class="grid">
+      <div class="card"><h3>Job Analysis</h3><p>Agents read the full job description first and map what the employer truly needs, requirement by requirement.</p></div>
+      <div class="card"><h3>Candidate Evaluation</h3><p>Your record is matched honestly against those requirements, so strengths lead and gaps are never hidden.</p></div>
+      <div class="card"><h3>Resume and Cover Letter</h3><p>Tailored documents are generated from your real experience, written for human readers and applicant tracking systems alike.</p></div>
+      <div class="card"><h3>AI Reviewer and Refinement</h3><p>A separate reviewer agent checks every claim, then the work is refined until it earns delivery.</p></div>
+      <div class="card"><h3>PDF Quality Checks</h3><p>Formatting, page count, and readability are verified on the final file, not assumed.</p></div>
+      <div class="card"><h3>ATS Testing and Delivery</h3><p>Compatibility testing and a final verification checklist close every application before it reaches your hands.</p></div>
+    </div>
+  </div>
+</section>
+
+<section id="how" class="soft">
+  <div class="wrap">
+    <div class="kicker">How It Works</div>
+    <h2>Many models. Specialized agents. One accountable result.</h2>
+    <p class="lead">No single model does everything well. Our ecosystem routes each task to the model and agent built for it, then verifies the result before delivery.</p>
+    <div class="steps">
+      <div class="step"><h3>Understand</h3><p>The goal is read in full, with its requirements, limits, and standards named up front.</p></div>
+      <div class="step"><h3>Assign</h3><p>Specialized agents take the parts they are built for, working as one coordinated team.</p></div>
+      <div class="step"><h3>Verify</h3><p>Reviewer agents check the work against the source, claim by claim, before anything ships.</p></div>
+      <div class="step"><h3>Deliver</h3><p>The finished result arrives with a checklist, so you can see exactly what was done and why.</p></div>
+    </div>
+  </div>
+</section>
+
+<section id="about">
+  <div class="wrap split">
+    <div>
+      <div class="kicker">About RealAICoach</div>
+      <h2>Service, security, and research, turned toward one goal</h2>
+      <p class="lead">RealAICoach LLC is an AI-powered SaaS company founded in January 2026 in San Antonio, Texas. We are building an ecosystem of multiple AI models, specialized AI agents, and intelligent automation.</p>
+      <p class="lead">The company grows out of a simple road: years of service, deep security work, and graduate research, turned toward one goal, a coach within everyone's reach.</p>
+    </div>
+    <div>
+      <div class="card"><h3>What we believe</h3><p>Good coaching should not depend on who you know or what you can pay. It should be personal, practical, honest about the facts, and available at the moment of need.</p></div>
+      <div class="card" style="margin-top:24px"><h3>How we build</h3><p>Every workflow is built the way security work is done: requirements first, verification at each step, and no claim that cannot be checked.</p></div>
+    </div>
+  </div>
+</section>
+
+<section id="founder" class="founder">
+  <div class="wrap">
+    <div class="kicker">Founder</div>
+    <h2>Adjimon Kouatonou, MBA</h2>
+    <p class="lead">Founder and CEO of RealAICoach LLC. U.S. Air Force veteran and cybersecurity professional with more than seven years supporting Air Force operational, cybersecurity, and IT environments, and a graduate researcher in machine learning.</p>
+    <div class="cred">
+      <span>MBA, IT Management</span><span>MS, Information Technology</span><span>MS, Cybersecurity Studies</span><span>MS Computer Science, AI and ML, in progress</span><span>CISM</span><span>CompTIA SecurityX (CASP+)</span><span>U.S. Air Force Veteran</span>
+    </div>
+    <div class="cta">
+      <a class="btn btn-gold" href="https://www.linkedin.com/in/adjimonkouatonou" target="_blank" rel="noopener">Connect with the Founder</a>
+    </div>
+  </div>
+</section>
+
+<section id="roles">
+  <div class="wrap">
+    <div class="kicker">Future Roles</div>
+    <h2>The team we are growing toward</h2>
+    <p class="lead">These are future roles, shared for information as we build. They are not open positions today. Follow our LinkedIn page to be first to know when a role truly opens.</p>
+    <div class="grid">
+      <div class="role"><h3>AI Engineer</h3><p>Builds and connects the models and agents at the heart of the ecosystem.</p></div>
+      <div class="role"><h3>Machine Learning Engineer</h3><p>Trains, evaluates, and improves the models behind every workflow.</p></div>
+      <div class="role"><h3>Cybersecurity Analyst</h3><p>Protects the platform, the data, and the trust our users place in us.</p></div>
+      <div class="role"><h3>Product Manager</h3><p>Turns user needs into roadmaps the whole team can build against.</p></div>
+      <div class="role"><h3>Customer Success Coach</h3><p>Stands beside our users, human to human, at every step of the journey.</p></div>
+    </div>
+    <div class="note">RealAICoach is not hiring for these roles yet. When we do, the posting will be real, the description complete, and the application open to everyone.</div>
+  </div>
+</section>
+
+<section id="contact" class="soft">
+  <div class="wrap">
+    <div class="kicker">Contact</div>
+    <h2>Follow the build</h2>
+    <div class="contact-box">
+      <p>RealAICoach LLC is headquartered in San Antonio, Texas. For product news, research, and lessons from the build, follow the company page. For partnership and speaking inquiries, connect with our founder.</p>
+      <div class="cta" style="margin-top:0">
+        <a class="btn btn-gold" href="https://www.linkedin.com/company/realaicoach/" target="_blank" rel="noopener">RealAICoach on LinkedIn</a>
+        <a class="btn btn-ghost" style="color:var(--navy);border-color:var(--navy)" href="https://www.linkedin.com/in/adjimonkouatonou" target="_blank" rel="noopener">Founder on LinkedIn</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <div><b>RealAICoach LLC</b> &middot; San Antonio, Texas &middot; Founded January 2026</div>
+    <div>One Ecosystem. Multiple AI Models. 100+ Specialized Agents. Limitless Possibilities.</div>
+  </div>
+</footer>
+</body>
+</html>
