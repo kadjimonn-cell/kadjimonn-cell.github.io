@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>One Algorithm, Three Verdicts: Support Vector Machines for Cancer Classification, Digit Recognition, and Housing Price Regression</title>
+<meta name="author" content="Adjimon Kouatonou">
+<meta name="description" content="Support Vector Machines across three problems: breast cancer classification at 98.25% accuracy, MNIST digit recognition at 96.70%, and California housing regression with an honest scale-mismatch diagnosis.">
+</head>
+<body>
+<article>
+<h1>One Algorithm, Three Verdicts: Support Vector Machines for Cancer Classification, Digit Recognition, and Housing Price Regression</h1>
+<p>By Adjimon Kouatonou</p>
+<p>🚀 New research published! One algorithm, three problems, three very different verdicts. 🔬</p>
+<p>I put the Support Vector Machine (SVM) to work on three tasks and reported all three results honestly, including the one that failed. 💡</p>
+<p>🎗️ Study 1, Breast Cancer Classification. On the Breast Cancer Wisconsin dataset (569 samples, 30 features), my linear SVM reached 97.37% accuracy. After grid-search tuning, the RBF SVM reached 98.25% test accuracy, 112 correct out of 114, with an F1-score of 0.9861. ✅</p>
+<p>✍️ Study 2, Handwritten Digit Recognition. A One-versus-the-Rest SVM trained on 6,000 MNIST images classified 967 of 1,000 unseen digits correctly: 96.70% accuracy, only 33 errors. Digit 9 was the hardest class. 🎯</p>
+<p>🏠 Study 3, California Housing Price Regression. Here the verdict reversed. Support Vector Regression produced a mean absolute error of about $90,271 and an R² of -0.0749, worse than predicting the average house value. Tuning barely moved the result. 📉</p>
+<p>🔍 Why did it fail? A scale mismatch. I standardized the features, but the target stayed on its raw dollar scale, so an epsilon tube of 0.1 dollars and a penalty C of 10 were far too small for values in the hundreds of thousands.</p>
+<p>📌 The lesson: an SVM is only as good as the scaling and setup around it. The same algorithm family that classifies cancer and digits beautifully can fail at regression when the setup is wrong. Reporting that honestly is part of good research. 🎓</p>
+<p>💻 Explore the notebooks yourself:</p>
+<p>Part 1: <a href="https://colab.research.google.com/drive/1IoqPLa3V3CEvr4swUzqUrS2evYXf6U4D?usp=sharing">https://colab.research.google.com/drive/1IoqPLa3V3CEvr4swUzqUrS2evYXf6U4D?usp=sharing</a></p>
+<p>Part 2: <a href="https://colab.research.google.com/drive/1aJ8z5TlTX-UcOh8zVWbDORJFYSYMsFvU?usp=sharing">https://colab.research.google.com/drive/1aJ8z5TlTX-UcOh8zVWbDORJFYSYMsFvU?usp=sharing</a></p>
+<p>Part 3: <a href="https://colab.research.google.com/drive/15T44UUTSGZ7Wk3Ynv0aAvRwVQkIJKRuj?usp=sharing">https://colab.research.google.com/drive/15T44UUTSGZ7Wk3Ynv0aAvRwVQkIJKRuj?usp=sharing</a></p>
+<p>🌐 All my research: <a href="https://kadjimonn-cell.github.io/">https://kadjimonn-cell.github.io/</a></p>
+<p>🙏 Thank you for reading. Follow my page for more research where cybersecurity and artificial intelligence meet. 🚀</p>
+</article>
+</body>
+</html>
