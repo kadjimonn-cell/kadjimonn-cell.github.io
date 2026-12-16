@@ -4,17 +4,18 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>One Algorithm, Three Verdicts: Support Vector Machines for Cancer Classification, Digit Recognition, and Housing Price Regression</title>
-<meta name="author" content="Adjimon Kouatonou">
-<meta name="description" content="Research Paper No. 06. Working paper. Support Vector Machines across three problems: breast cancer classification at 98.25% accuracy, MNIST digit recognition at 96.70%, and California housing regression with MAE $90,271, RMSE $124,163 and R-squared -0.0749. DOI 10.5281/zenodo.25168293.">
+<meta name="author" content="Adjimon Kouatonou, MBA">
+<meta name="description" content="Research Paper No. 06. Working paper, November 2026, 5 pages. Support Vector Machines across three problems: breast cancer classification at 98.25% accuracy (112/114, F1 0.9861), MNIST digit recognition at 96.70% (967/1000, 33 errors), and California housing regression MAE $90,271, RMSE $124,163, R-squared -0.0749 (epsilon 0.1, C=10, scale mismatch). DOI 10.5281/zenodo.25168293">
 </head>
 <body>
 <article>
 <h1>One Algorithm, Three Verdicts: Support Vector Machines for Cancer Classification, Digit Recognition, and Housing Price Regression</h1>
-<p>Research Paper No. 06. Working paper, November 2026.</p>
+<p>Research Paper No. 06. Working paper, November 2026. 5 pages (pages 1-5). First published 30 November 2026 (v1); current version v2, 13 December 2026.</p>
 <p>By Adjimon Kouatonou, MBA, Mercy University. ORCID: <a href="https://orcid.org/0009-0005-5500-4919">https://orcid.org/0009-0005-5500-4919</a></p>
 <p>DOI: <a href="https://doi.org/10.5281/zenodo.25168293">https://doi.org/10.5281/zenodo.25168293</a></p>
+<p>Concept DOI (all versions): <a href="https://doi.org/10.5281/zenodo.25059286">https://doi.org/10.5281/zenodo.25059286</a></p>
 <p>One algorithm, three problems, three very different verdicts. I put the Support Vector Machine (SVM) to work on three tasks and reported all three results honestly, including the one that failed.</p>
-<p>Study 1, Breast Cancer Classification. On the Breast Cancer Wisconsin dataset (569 samples, 30 features), my linear SVM reached 97.37% accuracy. After grid-search tuning, the RBF SVM reached 98.25% test accuracy, 112 correct out of 114, with an F1-score of 0.9861.</p>
+<p>Study 1, Breast Cancer Classification. On the Breast Cancer Wisconsin dataset (569 samples, 30 features), my linear SVM reached 97.37% accuracy. After grid-search tuning (9 combinations), the RBF SVM reached 98.25% test accuracy, 112 correct out of 114, with an F1-score of 0.9861.</p>
 <p>Study 2, Handwritten Digit Recognition. A One-versus-the-Rest SVM trained on 6,000 MNIST images classified 967 of 1,000 unseen digits correctly: 96.70% accuracy, only 33 errors. Digit 9 was the hardest class.</p>
 <p>Study 3, California Housing Price Regression. Here the verdict reversed. Support Vector Regression with epsilon 0.1 and C=10 produced MAE $90,271, RMSE $124,163 and R-squared -0.0749, worse than predicting the average house value. Tuning barely moved the result.</p>
 <p>Why did it fail? A scale mismatch. I standardized the features, but the target stayed on its raw dollar scale, so an epsilon tube of 0.1 dollars and a penalty C of 10 were far too small for values in the hundreds of thousands.</p>
@@ -25,8 +26,11 @@
 <p>Part 3, California housing: <a href="https://colab.research.google.com/drive/15T44UUTSGZ7Wk3Ynv0aAvRwVQkIJKRuj?usp=sharing">https://colab.research.google.com/drive/15T44UUTSGZ7Wk3Ynv0aAvRwVQkIJKRuj?usp=sharing</a></p>
 <p>Code: <a href="https://github.com/kadjimonn-cell/svm-three-verdicts">https://github.com/kadjimonn-cell/svm-three-verdicts</a></p>
 <p>LinkedIn Article: <a href="https://www.linkedin.com/pulse/one-algorithm-three-verdicts-support-vector-machines-digit-adjimon-j9mwc/">https://www.linkedin.com/pulse/one-algorithm-three-verdicts-support-vector-machines-digit-adjimon-j9mwc/</a></p>
+<p>LinkedIn announcement: <a href="https://www.linkedin.com/feed/update/urn:li:activity:7536803424114298881/">https://www.linkedin.com/feed/update/urn:li:activity:7536803424114298881/</a></p>
 <p>Medium: <a href="https://medium.com/@adjimonkouatonou/one-algorithm-three-verdicts-support-vector-machines-for-cancer-classification-digit-5fa4d36848a3">https://medium.com/@adjimonkouatonou/one-algorithm-three-verdicts-support-vector-machines-for-cancer-classification-digit-5fa4d36848a3</a></p>
 <p>ResearchGate: <a href="https://www.researchgate.net/publication/419101704_One_Algorithm_Three_Verdicts_Support_Vector_Machines_for_Cancer_Classification_Digit_Recognition_and_Housing_Price_Regression">https://www.researchgate.net/publication/419101704_One_Algorithm_Three_Verdicts_Support_Vector_Machines_for_Cancer_Classification_Digit_Recognition_and_Housing_Price_Regression</a></p>
+<p>Academia.edu: <a href="https://www.academia.edu/183970608/One_Algorithm_Three_Verdicts_Support_Vector_Machines_for_Cancer_Classification_Digit_Recognition_and_Housing_Price_Regression">https://www.academia.edu/183970608/One_Algorithm_Three_Verdicts_Support_Vector_Machines_for_Cancer_Classification_Digit_Recognition_and_Housing_Price_Regression</a></p>
+<p>Google Scholar: <a href="https://scholar.google.com/citations?user=yf0qPNsAAAAJ">https://scholar.google.com/citations?user=yf0qPNsAAAAJ</a></p>
 <p>All my research: <a href="https://kadjimonn-cell.github.io/">https://kadjimonn-cell.github.io/</a></p>
 <p>Thank you for reading. Follow my page for more research where cybersecurity and artificial intelligence meet.</p>
 </article>
