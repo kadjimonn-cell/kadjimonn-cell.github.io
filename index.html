@@ -451,8 +451,43 @@ footer.sitefoot::after{content:"";position:absolute;inset:0;background-image:lin
 @media(max-width:1050px){.sitefoot .footgrid{grid-template-columns:1.25fr .75fr 1fr}.sitefoot .companycol{grid-column:1/-1}}
 @media(max-width:760px){.sitefoot .footinner{padding:54px 19px 0}.sitefoot .footgrid{grid-template-columns:1fr}.sitefoot .identity{flex-direction:column}.sitefoot .portraitwrap img{width:118px;height:144px}.sitefoot .footbar .wrap{align-items:flex-start;flex-direction:column}}
 .portrait img{object-position:62% top!important;border:3px solid #f2c14e!important;box-shadow:0 34px 85px rgba(0,0,0,.5),0 0 0 8px rgba(122,18,48,.35),0 0 60px rgba(242,193,78,.25)!important}.portrait::before{border:2px solid rgba(242,193,78,.8)!important;background:linear-gradient(160deg,rgba(122,18,48,.35),rgba(61,214,198,.12))}
+
+/* Nav and credentials redesign 2026-12-20 */
+nav.topnav{position:sticky;top:0;z-index:60;background:radial-gradient(600px 180px at 12% 0%,rgba(242,193,78,.35),transparent 60%),radial-gradient(600px 200px at 88% 0%,rgba(124,58,237,.38),transparent 60%),linear-gradient(100deg,#071a33 0%,#0a3550 34%,#075e63 62%,#2b1b5e 100%)!important;border-bottom:4px solid transparent;border-image:linear-gradient(90deg,#f2c14e,#3dd6c6,#5b8cff,#a78bfa,#c2415a,#f2c14e) 1;box-shadow:0 14px 40px rgba(4,18,38,.35);backdrop-filter:blur(10px)}
+nav.topnav .navin{display:flex;align-items:center;justify-content:space-between;gap:22px;padding:12px 0!important;min-height:78px}
+nav.topnav .brand{display:flex;align-items:center;gap:14px;text-decoration:none;color:#fff;min-width:0}
+.navphoto{position:relative;flex:0 0 auto}
+.navphoto img{width:56px;height:56px;border-radius:50%;object-fit:cover;object-position:62% top;border:3px solid #f2c14e;box-shadow:0 0 0 4px rgba(61,214,198,.35),0 10px 24px rgba(0,0,0,.35);display:block}
+.navphoto i{position:absolute;right:-6px;bottom:-4px;background:linear-gradient(135deg,#f2c14e,#d97706);color:#071a33;font-style:normal;font-weight:900;font-size:10px;padding:3px 6px;border-radius:999px;border:2px solid #fff}
+.brandtext{display:flex;flex-direction:column;line-height:1.15}
+.brandtext strong{font-family:Georgia,serif;font-size:1.32rem;color:#fff;letter-spacing:.2px;white-space:nowrap}
+.brandtext strong em{font-style:normal;color:#f2c14e}
+.brandtext small{color:#9fe8dd;font-size:.68rem;font-weight:800;letter-spacing:.14em;text-transform:uppercase;margin-top:4px}
+nav.topnav .navlinks{display:flex;align-items:center;gap:8px;flex-wrap:wrap;justify-content:flex-end}
+nav.topnav .navlinks a{color:#fff!important;text-decoration:none;font-weight:800;font-size:.92rem;padding:10px 16px;border-radius:999px;border:1px solid rgba(255,255,255,.22);background:rgba(255,255,255,.08);transition:.2s}
+nav.topnav .navlinks a.n1{box-shadow:inset 0 -3px 0 #f2c14e}nav.topnav .navlinks a.n2{box-shadow:inset 0 -3px 0 #3dd6c6}nav.topnav .navlinks a.n3{box-shadow:inset 0 -3px 0 #7aa7ff}nav.topnav .navlinks a.n4{box-shadow:inset 0 -3px 0 #c4b5fd}
+nav.topnav .navlinks a:hover{transform:translateY(-2px);background:rgba(255,255,255,.18)}
+nav.topnav .navlinks a.navcta{background:linear-gradient(90deg,#f2c14e,#f59e0b)!important;color:#071a33!important;border-color:#ffe2a0;box-shadow:0 10px 24px rgba(242,193,78,.35)}
+.cred .pills{display:flex;flex-wrap:wrap;gap:9px}
+.cred .pills span{padding:11px 15px!important;font-size:.92rem!important;font-weight:850}
+.cred .pills span:last-child{width:100%;text-align:center;padding:13px 15px!important}
+.credextra{margin-top:26px}
+.credextra h4{display:flex;align-items:center;gap:10px;color:#fff;font-family:Georgia,serif;font-size:1.12rem;margin:24px 0 13px}
+.credextra .dot{width:12px;height:12px;border-radius:50%;flex:0 0 auto}.credextra .dot.gold{background:#f2c14e;box-shadow:0 0 0 5px rgba(242,193,78,.2)}.credextra .dot.teal{background:#3dd6c6;box-shadow:0 0 0 5px rgba(61,214,198,.2)}
+.honors{list-style:none!important;padding:0!important;margin:0!important;display:grid;gap:10px}
+.honors li{background:linear-gradient(120deg,rgba(255,255,255,.14),rgba(255,255,255,.06));border:1px solid rgba(255,255,255,.2);border-left:5px solid #f2c14e;border-radius:14px;padding:13px 16px!important;display:flex;flex-direction:column;gap:2px}
+.honors li:nth-child(2){border-left-color:#3dd6c6}.honors li:nth-child(3){border-left-color:#c4b5fd}
+.honors b{color:#fff;font-size:.98rem}.honors span{color:#c7e8e4;font-size:.86rem}
+.honors li::before{display:none!important;content:none!important}
+.focus{display:flex;flex-wrap:wrap;gap:8px}
+.focus span{padding:9px 13px;border-radius:999px;font-weight:800;font-size:.85rem;color:#071a33;background:#a7f3ea}
+.focus span:nth-child(2){background:#c4b5fd}.focus span:nth-child(3){background:#fda4af}.focus span:nth-child(4){background:#93c5fd}.focus span:nth-child(5){background:#fde68a}.focus span:nth-child(6){background:#bbf7d0}
+.lang{margin-top:20px;background:linear-gradient(90deg,rgba(242,193,78,.22),rgba(61,214,198,.18));border:1px solid rgba(242,193,78,.45);border-radius:14px;padding:14px 16px;display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
+.lang b{color:#f2c14e;letter-spacing:.08em;text-transform:uppercase;font-size:.8rem}.lang span{color:#fff;font-weight:750}
+@media(max-width:980px){.brandtext small{display:none}nav.topnav .navlinks a.navcta{display:none}}
+@media(max-width:680px){nav.topnav .navin{flex-direction:column;align-items:flex-start;padding:12px 0 14px!important}.brandtext strong{font-size:1.12rem}nav.topnav .navlinks{justify-content:flex-start}nav.topnav .navlinks a{padding:8px 12px;font-size:.85rem}}
 </style></head><body>
-<nav><div class="wrap navin"><a class="brand" href="#top">Adjimon Kouatonou<span>, MBA</span></a><div class="navlinks"><a href="#about">About</a><a href="#research">Research</a><a href="#publications">Publications</a><a href="#profiles">Profiles</a></div></div></nav>
+<nav class="topnav"><div class="wrap navin"><a class="brand" href="#top"><span class="navphoto"><img src="portrait.jpg" alt="Adjimon Kouatonou"><i>AK</i></span><span class="brandtext"><strong>Adjimon Kouatonou<em>, MBA</em></strong><small>Cybersecurity &middot; Artificial Intelligence &middot; Open Research</small></span></a><div class="navlinks"><a class="n1" href="#about">About</a><a class="n2" href="#research">Research</a><a class="n3" href="#publications">Publications</a><a class="n4" href="#profiles">Profiles</a><a class="navcta" href="#paper-19">Read Paper No. 19</a></div></div></nav>
 <header class="hero" id="top"><div class="wrap herogrid"><div>
 <div class="kicker">Cybersecurity · Artificial Intelligence · Open Research</div><h1>Adjimon Kouatonou</h1>
 <p class="lede" style="font-size:1.35rem;line-height:1.65;font-weight:600">Advancing <span style="color:#f2c14e">cybersecurity</span> and <span style="color:#3dd6c6">artificial intelligence</span> through <span style="color:#a8c8ff">rigorous, open, and reproducible research</span> that protects <span style="color:#f2c14e">people, institutions,</span> and the systems they depend on.</p>
@@ -464,7 +499,12 @@ footer.sitefoot::after{content:"";position:absolute;inset:0;background-image:lin
 <p>That experience shapes every study here. A model can look accurate in a lab and still hurt people when the subject, the data, or the setting changes. I look for that moment. I count the loss, show the limits, and leave leaders, students, and builders with something they can verify and use.</p>
 <p>Through RealAICoach LLC, I'm also building career technology with the same standard: useful for real people, careful with their data, and honest about what the system knows.</p></div>
 <aside class="cred"><h3>Education and credentials</h3><ul><li>MS Computer Science, AI and Machine Learning, Mercy University, in progress</li><li>MBA, IT Management</li><li>MS Information Technology</li><li>MS Cybersecurity Studies</li></ul>
-<div class="pills"><span>CISM</span><span>CompTIA SecurityX</span><span>CySA+</span><span>PenTest+</span><span>Security+</span><span>AWS Certified AI Practitioner</span><span>Active DoD Secret Clearance</span></div></aside></div></section>
+<div class="pills"><span>CISM</span><span>CompTIA SecurityX</span><span>CySA+</span><span>PenTest+</span><span>Security+</span><span>AWS Certified AI Practitioner</span><span>Active DoD Secret Clearance</span></div>
+<div class="credextra"><h4><span class="dot gold"></span>Honors and affiliations</h4>
+<ul class="honors"><li><b>SALUTE</b><span>Veterans National Honor Society</span></li><li><b>Student Veterans of America</b><span>Veteran student community</span></li><li><b>U.S. Air Force Veteran</b><span>Honorable service, federal security experience</span></li></ul>
+<h4><span class="dot teal"></span>Research focus</h4>
+<div class="focus"><span>Cybersecurity</span><span>AI and Machine Learning</span><span>Data Protection</span><span>Zero Trust</span><span>Privacy</span><span>Reproducible Research</span></div>
+<div class="lang"><b>Languages</b><span>French &middot; English &middot; Yoruba</span></div></div></aside></div></section>
 <section id="research"><div class="wrap"><div class="eyebrow">Research agenda</div><h2>Four questions guide the work.</h2><p class="intro">Cybersecurity and artificial intelligence belong in the same conversation. These pillars keep that conversation grounded in people, evidence, and decisions.</p>
 <div class="pillars">
 <div class="pillar"><b>01</b><h3>Security</h3><p>Which weakness should defenders fix first, and what proof supports that choice?</p></div>
