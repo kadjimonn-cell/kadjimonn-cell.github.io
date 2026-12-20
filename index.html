@@ -287,6 +287,124 @@ footer{padding:58px 0;background:radial-gradient(620px 260px at 8% 0%,rgba(45,21
 footer::before{height:6px;background:linear-gradient(90deg,#f2c14e,#2dd4bf,#38bdf8,#8b5cf6,#e11d63,#f2c14e)}
 footer b{font-size:23px;background:linear-gradient(90deg,#fff,#ffe29a);-webkit-background-clip:text;background-clip:text;color:transparent}
 @media(max-width:640px){.profiles{padding:70px 0}.linkcard{min-height:0}}
+
+/* BOLD v3: rich colorful academic site, no plain expanses */
+body{background:#f3e7d3}
+section{padding:96px 0}
+.eyebrow{display:inline-flex;color:#071a33;background:linear-gradient(90deg,#f2c14e,#3dd6c6);padding:8px 16px;border-radius:999px;font-weight:850;box-shadow:0 12px 28px rgba(10,35,61,.18)}
+.eyebrow::before{background:#071a33;width:18px}
+h2{font-size:clamp(38px,4.6vw,56px)}
+
+/* Hero, richer */
+.hero{background:
+radial-gradient(760px 560px at 90% 4%,rgba(45,212,191,.62),transparent 60%),
+radial-gradient(680px 560px at 4% 104%,rgba(242,193,78,.48),transparent 60%),
+radial-gradient(620px 480px at 56% 112%,rgba(139,92,246,.55),transparent 62%),
+radial-gradient(420px 320px at 38% 0%,rgba(56,189,248,.35),transparent 65%),
+linear-gradient(126deg,#04101f,#0a2f55 44%,#074f57 76%,#24194f)}
+.hero h1{background:linear-gradient(92deg,#ffffff 25%,#ffe29a 72%,#7ef0df);-webkit-background-clip:text;background-clip:text;color:transparent}
+.roles{background:linear-gradient(100deg,rgba(242,193,78,.18),rgba(45,212,191,.14) 55%,rgba(139,92,246,.16));border:1px solid rgba(255,255,255,.22);border-left:6px solid #f2c14e;backdrop-filter:blur(8px)}
+
+/* About: warm ivory, teal and gold showcase */
+.about{overflow:hidden;border:0;background:
+radial-gradient(780px 520px at 2% 0%,rgba(45,212,191,.58),transparent 60%),
+radial-gradient(760px 540px at 100% 4%,rgba(242,193,78,.72),transparent 60%),
+radial-gradient(700px 500px at 88% 108%,rgba(139,92,246,.42),transparent 62%),
+radial-gradient(560px 420px at 18% 112%,rgba(244,114,182,.28),transparent 65%),
+linear-gradient(132deg,#fff3d6 0%,#e6f4ec 38%,#e3ecff 72%,#f3e4ff 100%)}
+.about::after{content:"";position:absolute;inset:0;background-image:linear-gradient(rgba(11,43,77,.055) 1px,transparent 1px),linear-gradient(90deg,rgba(11,43,77,.055) 1px,transparent 1px);background-size:54px 54px;mask-image:linear-gradient(180deg,black,transparent 92%);pointer-events:none}
+.about .wrap{position:relative;z-index:1}
+.aboutgrid{gap:42px;align-items:stretch}
+.aboutgrid>div:first-child{position:relative;padding:42px;border-radius:26px;background:linear-gradient(160deg,rgba(255,253,246,.96),rgba(255,243,214,.92) 48%,rgba(226,246,240,.94));border:1px solid rgba(255,255,255,.95);box-shadow:0 30px 75px rgba(92,64,12,.20)}
+.aboutgrid>div:first-child::before{content:"";position:absolute;inset:0 0 auto;height:10px;border-radius:26px 26px 0 0;background:linear-gradient(90deg,#f2c14e,#0f766e,#2563eb,#8b5cf6,#e11d63)}
+.about h2{background:linear-gradient(92deg,#071a33 8%,#0b655e 48%,#5432a8 82%,#9b2c4f);-webkit-background-clip:text;background-clip:text;color:transparent;margin:22px 0 28px}
+.about p{position:relative;color:#223a52;padding:24px 24px 22px 28px;border-radius:18px;margin:0 0 18px;box-shadow:0 14px 34px rgba(10,35,61,.10);border:1px solid rgba(255,255,255,.9)}
+.about p::before{display:block;font-size:11px;letter-spacing:.18em;text-transform:uppercase;font-weight:900;margin-bottom:9px}
+.about p:nth-of-type(1){background:linear-gradient(120deg,#fff0bd,#ffe3a3);border-left:8px solid #d99a06;font-size:18.5px}
+.about p:nth-of-type(1)::before{content:"Federal security experience";color:#8a5a08}
+.about p:nth-of-type(2){background:linear-gradient(120deg,#c9f2e7,#dff6f1);border-left:8px solid #0f766e}
+.about p:nth-of-type(2)::before{content:"How I do the research";color:#0b655e}
+.about p:nth-of-type(3){background:linear-gradient(120deg,#e3d8ff,#f3e8ff);border-left:8px solid #6d4ac8;margin-bottom:0}
+.about p:nth-of-type(3)::before{content:"What I am building";color:#5432a8}
+.cred{padding:38px;border-radius:26px;border:1px solid rgba(255,255,255,.65);box-shadow:0 32px 80px rgba(7,35,70,.38);background:
+radial-gradient(420px 320px at 100% 0%,rgba(242,193,78,.58),transparent 62%),
+radial-gradient(420px 360px at 0% 108%,rgba(139,92,246,.62),transparent 62%),
+linear-gradient(150deg,#0a3564,#07656a 55%,#35216e)}
+.cred::before{height:10px;background:linear-gradient(90deg,#f2c14e,#2dd4bf,#38bdf8,#c4b5fd)}
+.cred h3{font-size:30px;background:linear-gradient(90deg,#fff,#ffe29a 60%,#7ef0df);-webkit-background-clip:text;background-clip:text;color:transparent}
+.cred li{background:rgba(255,255,255,.11);border:1px solid rgba(255,255,255,.20);border-radius:14px;padding:15px 16px 15px 38px;margin-bottom:11px;color:#f0f7ff;font-weight:650}
+.pills span{border:0;color:#071a33!important;font-weight:850;box-shadow:0 9px 20px rgba(0,0,0,.18)}
+.pills span:nth-child(1){background:linear-gradient(135deg,#f6cf68,#f59e0b)}
+.pills span:nth-child(2){background:linear-gradient(135deg,#5eead4,#2dd4bf)}
+.pills span:nth-child(3){background:linear-gradient(135deg,#bfdbfe,#7dd3fc)}
+.pills span:nth-child(4){background:linear-gradient(135deg,#ddd6fe,#c4b5fd)}
+.pills span:nth-child(5){background:linear-gradient(135deg,#fed7aa,#fda4af)}
+.pills span:nth-child(6){background:linear-gradient(135deg,#a5f3fc,#93c5fd)}
+.pills span:last-child{background:linear-gradient(135deg,#f2c14e,#3dd6c6);padding:10px 15px}
+
+/* Research: deep stage, vivid full color pillars */
+#research{overflow:hidden;color:#fff;background:
+radial-gradient(780px 500px at 4% 0%,rgba(45,212,191,.55),transparent 60%),
+radial-gradient(760px 520px at 100% 8%,rgba(242,193,78,.45),transparent 60%),
+radial-gradient(760px 560px at 72% 112%,rgba(139,92,246,.62),transparent 62%),
+linear-gradient(130deg,#05152a,#0a335e 45%,#064e57 76%,#24194f)}
+#research h2{background:linear-gradient(90deg,#fff 15%,#ffe29a 55%,#7ef0df);-webkit-background-clip:text;background-clip:text;color:transparent}
+#research .intro{color:#dcebf7;font-size:19px}
+.pillar{min-height:300px;padding:36px 30px;border:1px solid rgba(255,255,255,.45);border-radius:24px;color:#fff;box-shadow:0 28px 65px rgba(0,0,0,.34)}
+.pillar::before{height:10px;background:linear-gradient(90deg,rgba(255,255,255,.95),#f2c14e,rgba(255,255,255,.25))}
+.pillar::after{background:radial-gradient(circle,rgba(255,255,255,.38),transparent 68%);width:190px;height:190px}
+.pillar:nth-child(1){background:linear-gradient(155deg,#0d8a7d,#075e56 62%,#063f4a)}
+.pillar:nth-child(2){background:linear-gradient(155deg,#7c4dff,#5432a8 62%,#2e1a63)}
+.pillar:nth-child(3){background:linear-gradient(155deg,#2f7de1,#1a46a8 62%,#102a68)}
+.pillar:nth-child(4){background:linear-gradient(155deg,#c33a5c,#8a2440 60%,#57182c)}
+.pillar b{background:linear-gradient(140deg,#ffffff,#ffe29a);color:#071a33;width:62px;height:62px;border-radius:19px;box-shadow:0 14px 30px rgba(0,0,0,.25)}
+.pillar h3{color:#fff;font-size:27px}
+.pillar p{color:#f2f7fc;font-size:16.5px;line-height:1.7}
+
+/* Publications: warm rich library */
+#publications{padding-top:96px!important;background:
+radial-gradient(840px 560px at 0% 0%,rgba(242,193,78,.72),transparent 60%),
+radial-gradient(820px 560px at 100% 3%,rgba(45,212,191,.58),transparent 60%),
+radial-gradient(900px 700px at 100% 52%,rgba(139,92,246,.34),transparent 64%),
+radial-gradient(900px 700px at 0% 82%,rgba(56,189,248,.34),transparent 64%),
+linear-gradient(150deg,#ffedc2 0%,#e2f2e9 30%,#e3eaff 62%,#f6e3f2 100%)}
+#publications h2{background:linear-gradient(92deg,#071a33,#0b655e 45%,#5432a8 80%,#9b2c4f);-webkit-background-clip:text;background-clip:text;color:transparent}
+#publications .intro{color:#2c435c;font-size:19px;font-weight:600}
+.tools{background:linear-gradient(120deg,rgba(7,26,51,.97),rgba(7,79,87,.96) 58%,rgba(36,25,79,.97));border:1px solid rgba(255,255,255,.5);border-radius:22px;box-shadow:0 26px 65px rgba(7,26,51,.34);padding:22px}
+.tools::before{height:7px;margin:-22px -22px 19px;background:linear-gradient(90deg,#f2c14e,#2dd4bf,#38bdf8,#8b5cf6,#e11d63)}
+.search{border:2px solid #f2c14e;background:#fffdf4;font-size:17px;padding:18px 20px}
+button{border:0;font-weight:850;box-shadow:0 8px 20px rgba(0,0,0,.18)}
+button[data-f="all"]{background:#ffe29a;color:#5c3d05}
+button[data-f="security"]{background:#99f6e4;color:#064e47}
+button[data-f="trust"]{background:#ddd6fe;color:#3f2485}
+button[data-f="methods"]{background:#bfdbfe;color:#123d86}
+button[data-f="career"]{background:#fed7aa;color:#713d06}
+button.active{outline:3px solid #fff;outline-offset:2px}
+.paper{border-radius:24px;border:2px solid var(--accent2);box-shadow:0 24px 60px rgba(10,35,61,.18);background:linear-gradient(165deg,var(--soft),#ffffff 46%,#fffaf0)}
+.paper::before{height:12px;background:linear-gradient(90deg,var(--accent),var(--accent2),#f2c14e)}
+.paper[data-topic="security"]{--soft:#bdf0e4}
+.paper[data-topic="trust"]{--soft:#ded2ff}
+.paper[data-topic="methods"]{--soft:#c7ddff}
+.paper[data-topic="career"]{--soft:#ffe0a3}
+.paper h3{color:#0a2542;font-size:28px}
+.cardtop span{background:linear-gradient(135deg,var(--accent),var(--accent2));color:#fff;padding:8px 13px;box-shadow:0 9px 20px rgba(10,35,61,.20)}
+.cardtop em{color:#40566e;font-weight:850}
+.paper p{color:#2f4359}
+.paperlinks{border-top:2px solid var(--accent2)}
+.paperlinks a{background:var(--accent);color:#fff;padding:9px 14px;box-shadow:0 8px 18px rgba(10,35,61,.16)}
+.paperlinks a:hover{background:#071a33}
+.paper.featured{border:3px solid #d99a25;background:linear-gradient(180deg,#ffe8b8,#fff7e6 42%,#e6f6f1);box-shadow:0 38px 95px rgba(109,34,56,.30)}
+.empty{background:linear-gradient(120deg,#fff0bd,#e3d8ff);border:2px dashed #6d4ac8;color:#35216e;font-weight:700}
+
+@media(max-width:640px){
+section{padding:64px 0}
+.aboutgrid>div:first-child{padding:30px 22px}
+.about p{padding:20px 18px}
+.cred{padding:30px 22px}
+.pillar{min-height:0}
+#publications{padding-top:64px!important}
+.tools{padding:16px}.tools::before{margin:-16px -16px 15px}}
+.eyebrow::before,.kicker::before,.section-label::before,[class*="eyebrow"]::before{display:none!important;content:none!important}
 </style></head><body>
 <nav><div class="wrap navin"><a class="brand" href="#top">Adjimon Kouatonou<span>, MBA</span></a><div class="navlinks"><a href="#about">About</a><a href="#research">Research</a><a href="#publications">Publications</a><a href="#profiles">Profiles</a></div></div></nav>
 <header class="hero" id="top"><div class="wrap herogrid"><div>
