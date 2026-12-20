@@ -405,6 +405,51 @@ section{padding:64px 0}
 #publications{padding-top:64px!important}
 .tools{padding:16px}.tools::before{margin:-16px -16px 15px}}
 .eyebrow::before,.kicker::before,.section-label::before,[class*="eyebrow"]::before{display:none!important;content:none!important}
+
+/* Footer redesign 2026-12-20 */
+footer.sitefoot{position:relative;overflow:hidden;padding:0;color:#d7e6f5;font-size:15px;background:radial-gradient(760px 360px at 6% 0%,rgba(45,212,191,.42),transparent 66%),radial-gradient(700px 380px at 52% -10%,rgba(56,189,248,.30),transparent 66%),radial-gradient(760px 400px at 100% 10%,rgba(139,92,246,.46),transparent 68%),radial-gradient(560px 300px at 88% 110%,rgba(242,193,78,.30),transparent 68%),linear-gradient(115deg,#04101f 0%,#082b4d 34%,#06444a 64%,#241653 100%)}
+footer.sitefoot::before{height:7px;background:linear-gradient(90deg,#f2c14e,#2dd4bf,#38bdf8,#8b5cf6,#e11d63,#f2c14e);z-index:3}
+footer.sitefoot::after{content:"";position:absolute;inset:0;background-image:linear-gradient(rgba(255,255,255,.045) 1px,transparent 1px),linear-gradient(90deg,rgba(255,255,255,.045) 1px,transparent 1px);background-size:52px 52px;pointer-events:none}
+.sitefoot .footinner{position:relative;z-index:2;padding:72px 28px 0}
+.sitefoot .footgrid{display:grid;grid-template-columns:1.45fr .72fr 1fr 1.05fr;gap:34px;align-items:start}
+.sitefoot .identity{display:flex;gap:20px;align-items:flex-start}
+.sitefoot .portraitwrap{position:relative;flex:0 0 auto}
+.sitefoot .portraitwrap img{width:104px;height:128px;object-fit:cover;object-position:center top;border-radius:20px;border:3px solid rgba(242,193,78,.9);box-shadow:0 20px 45px rgba(0,0,0,.38),0 0 0 6px rgba(45,212,191,.16);display:block}
+.sitefoot .monogram{position:absolute;right:-13px;bottom:-13px;width:44px;height:44px;border-radius:50%;display:grid;place-items:center;font-family:Georgia,serif;font-weight:800;font-size:15px;color:#071a33;background:linear-gradient(135deg,#ffe29a,#f2c14e 55%,#2dd4bf);border:3px solid #082b4d;box-shadow:0 12px 28px rgba(0,0,0,.35)}
+.sitefoot h3{margin:0 0 8px;font-family:Georgia,serif;font-size:30px;line-height:1.12;background:linear-gradient(90deg,#fff,#ffe29a 58%,#7ef0df);-webkit-background-clip:text;background-clip:text;color:transparent}
+.sitefoot .degrees{color:#7ef0df;font-weight:800;letter-spacing:.08em;text-transform:uppercase;font-size:11px;margin-bottom:14px}
+.sitefoot .titles{margin:0;padding:0;list-style:none;line-height:1.55;color:#e6f0fa;font-size:14.5px}
+.sitefoot .titles li{margin:3px 0}
+.sitefoot .titles li::before{content:"";display:inline-block;width:7px;height:7px;border-radius:50%;margin-right:9px;background:#f2c14e}
+.sitefoot .titles li:nth-child(2)::before{background:#2dd4bf}.sitefoot .titles li:nth-child(3)::before{background:#38bdf8}.sitefoot .titles li:nth-child(4)::before{background:#a78bfa}
+.sitefoot h4{margin:4px 0 18px;color:#fff;font-family:Georgia,serif;font-size:19px}
+.sitefoot h4 span{display:block;width:46px;height:4px;border-radius:99px;margin-top:9px;background:linear-gradient(90deg,#f2c14e,#2dd4bf)}
+.sitefoot .quick{list-style:none;margin:0;padding:0;display:grid;gap:10px}
+.sitefoot .quick a{display:flex;justify-content:space-between;align-items:center;text-decoration:none;color:#e6f0fa;font-weight:700;padding:11px 14px;border-radius:13px;background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.14);transition:.2s}
+.sitefoot .quick a:hover{background:rgba(255,255,255,.17);transform:translateX(4px);color:#fff}
+.sitefoot .quick a i{font-style:normal;color:#f2c14e}
+.sitefoot .pillars{display:grid;grid-template-columns:1fr 1fr;gap:11px}
+.sitefoot .pillars a{text-decoration:none;color:#fff;font-weight:800;font-size:13.5px;line-height:1.3;padding:16px 14px;border-radius:16px;min-height:72px;box-shadow:0 14px 30px rgba(0,0,0,.22);transition:.2s}
+.sitefoot .pillars a:hover{transform:translateY(-4px)}
+.sitefoot .pillars small{display:block;font-size:10px;letter-spacing:.14em;opacity:.82;margin-bottom:6px}
+.sitefoot .pillars a:nth-child(1){background:linear-gradient(140deg,#0f766e,#14b8a6)}
+.sitefoot .pillars a:nth-child(2){background:linear-gradient(140deg,#5b21b6,#8b5cf6)}
+.sitefoot .pillars a:nth-child(3){background:linear-gradient(140deg,#075985,#0ea5e9)}
+.sitefoot .pillars a:nth-child(4){background:linear-gradient(140deg,#881337,#e11d63)}
+.sitefoot .company{padding:22px;border-radius:20px;background:linear-gradient(150deg,rgba(255,255,255,.16),rgba(255,255,255,.06));border:1px solid rgba(255,255,255,.20);box-shadow:0 20px 45px rgba(0,0,0,.22);backdrop-filter:blur(8px)}
+.sitefoot .company strong{display:block;font-family:Georgia,serif;font-size:21px;color:#fff;margin-bottom:7px}
+.sitefoot .company p{margin:0 0 14px;line-height:1.65;color:#d7e6f5;font-size:14px}
+.sitefoot .chips{display:flex;flex-wrap:wrap;gap:7px}
+.sitefoot .chips span{font-size:11px;font-weight:800;padding:7px 10px;border-radius:999px;color:#071a33;background:#ffe29a}
+.sitefoot .chips span:nth-child(2){background:#7ef0df}.sitefoot .chips span:nth-child(3){background:#bae6fd}.sitefoot .chips span:nth-child(4){background:#ddd6fe}
+.sitefoot .footbar{position:relative;z-index:2;margin-top:52px;border-top:1px solid rgba(255,255,255,.17);background:rgba(2,8,20,.38)}
+.sitefoot .footbar .wrap{display:flex;justify-content:space-between;align-items:center;gap:20px;flex-wrap:wrap;padding-top:22px;padding-bottom:22px}
+.sitefoot .copy{line-height:1.6;color:#b9cee2;font-size:13.5px}
+.sitefoot .copy b{background:none;-webkit-text-fill-color:#fff;color:#fff;font-family:inherit;font-size:13.5px}
+.sitefoot .topbtn{text-decoration:none;font-weight:900;color:#071a33!important;padding:13px 20px;border-radius:999px;background:linear-gradient(90deg,#f2c14e,#7ef0df);box-shadow:0 14px 32px rgba(0,0,0,.30)}
+.sitefoot .topbtn:hover{filter:brightness(1.07)}
+@media(max-width:1050px){.sitefoot .footgrid{grid-template-columns:1.25fr .75fr 1fr}.sitefoot .companycol{grid-column:1/-1}}
+@media(max-width:760px){.sitefoot .footinner{padding:54px 19px 0}.sitefoot .footgrid{grid-template-columns:1fr}.sitefoot .identity{flex-direction:column}.sitefoot .portraitwrap img{width:118px;height:144px}.sitefoot .footbar .wrap{align-items:flex-start;flex-direction:column}}
 </style></head><body>
 <nav><div class="wrap navin"><a class="brand" href="#top">Adjimon Kouatonou<span>, MBA</span></a><div class="navlinks"><a href="#about">About</a><a href="#research">Research</a><a href="#publications">Publications</a><a href="#profiles">Profiles</a></div></div></nav>
 <header class="hero" id="top"><div class="wrap herogrid"><div>
@@ -510,7 +555,12 @@ section{padding:64px 0}
     </div>
     
 <p style="color:#9fb4c8;margin-top:28px">Research interests: machine learning, cybersecurity, passkeys, phishing, AI fraud, identity verification, data protection, natural language processing, intrusion detection, vulnerability management, and Zero Trust Architecture.</p></div></section>
-<footer><div class="wrap foot"><div><b>Adjimon Kouatonou, MBA</b><br>U.S. Air Force Veteran · Cybersecurity and AI Researcher</div><div>Founder and CEO, RealAICoach LLC<br>Open research. Reproducible evidence. People first.</div></div></footer>
+<footer class="sitefoot"><div class="wrap footinner"><div class="footgrid">
+<div class="identity"><div class="portraitwrap"><img src="portrait.jpg" alt="Adjimon Kouatonou"><span class="monogram">AK</span></div><div><div class="degrees">Cybersecurity · Artificial Intelligence · Open Research</div><h3>Adjimon Kouatonou, MBA</h3><ul class="titles"><li>U.S. Air Force Veteran</li><li>Information Systems Security Officer</li><li>Aspiring Information Systems Security Engineer</li><li>MS Computer Science, AI and Machine Learning, Mercy University</li></ul></div></div>
+<nav aria-label="Footer"><h4>Explore<span></span></h4><ul class="quick"><li><a href="#about">About <i>›</i></a></li><li><a href="#research">Research <i>›</i></a></li><li><a href="#publications">Publications <i>›</i></a></li><li><a href="#profiles">Profiles <i>›</i></a></li></ul></nav>
+<div><h4>Research pillars<span></span></h4><div class="pillars"><a href="#research"><small>01</small>Security</a><a href="#research"><small>02</small>Privacy</a><a href="#research"><small>03</small>Engineering</a><a href="#research"><small>04</small>Data Protection</a></div></div>
+<div class="companycol"><h4>RealAICoach LLC<span></span></h4><div class="company"><strong>Founder and CEO</strong><p>Career technology built with the same standard as the research on this page: useful for real people, careful with their data, and clear about what the system knows.</p><div class="chips"><span>CISM</span><span>CompTIA SecurityX</span><span>CySA+</span><span>PenTest+</span></div></div></div>
+</div></div><div class="footbar"><div class="wrap"><div class="copy"><b>© 2026 Adjimon Kouatonou. All rights reserved.</b><br>Each study keeps its DOI, evidence, and public links together so readers can check the work for themselves.</div><a class="topbtn" href="#top">Back to top ↑</a></div></div></footer>
 <script>
 let f='all';const q=document.getElementById('q'),cards=[...document.querySelectorAll('.paper')],empty=document.getElementById('empty');
 function run(){let n=0;const t=q.value.toLowerCase().trim();cards.forEach(c=>{const ok=(f==='all'||c.dataset.topic===f)&&(!t||c.innerText.toLowerCase().includes(t));c.style.display=ok?'flex':'none';if(ok)n++});empty.style.display=n?'none':'block'}
