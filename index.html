@@ -606,4 +606,4 @@ nav.topnav .navlinks a.navcta{background:linear-gradient(90deg,#f2c14e,#f59e0b)!
 let f='all';const q=document.getElementById('q'),cards=[...document.querySelectorAll('.paper')],empty=document.getElementById('empty');
 function run(){let n=0;const t=q.value.toLowerCase().trim();cards.forEach(c=>{const ok=(f==='all'||c.dataset.topic===f)&&(!t||c.innerText.toLowerCase().includes(t));c.style.display=ok?'flex':'none';if(ok)n++});empty.style.display=n?'none':'block'}
 q.addEventListener('input',run);document.querySelectorAll('[data-f]').forEach(b=>b.onclick=()=>{document.querySelectorAll('[data-f]').forEach(x=>x.classList.remove('active'));b.classList.add('active');f=b.dataset.f;run()});
-</script></body></html>
+</script><script>document.addEventListener('DOMContentLoaded',()=>{const f=document.querySelector('#grid .paper');const b=document.querySelector('.navcta');if(f&&b&&f.id){const n=f.id.replace('paper-','');b.textContent='Read Paper No. '+n;b.href='#'+f.id;}});</script></body></html>
