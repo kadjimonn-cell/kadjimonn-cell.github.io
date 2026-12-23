@@ -1,0 +1,18 @@
+# Adjimon Kouatonou, MBA | Cybersecurity and AI Research
+
+> Official research hub of Adjimon Kouatonou, MBA, U.S. Air Force Veteran, Information Technology Specialist and cybersecurity and AI security researcher.
+
+Canonical site: https://kadjimonn-cell.github.io/
+Sitemap: https://kadjimonn-cell.github.io/sitemap.xml
+LinkedIn: https://www.linkedin.com/in/adjimonkouatonou
+GitHub: https://github.com/kadjimonn-cell
+ORCID: https://orcid.org/0009-0005-5500-4919
+
+## Education
+
+- MS Computer Science, AI and Machine Learning, Mercy University, New York, United States of America, in progress
+- MBA, IT Management, American Military University (AMU), West Virginia, United States of America
+- MS Information Technology, American Military University (AMU), West Virginia, United States of America
+- MS Cybersecurity Studies, American Military University (AMU), West Virginia, United States of America
+- BS Computer Technology, American Military University (AMU), West Virginia, United States of America
+- AAS Transportation and Vehicle Maintenance, Community College of the Air Force (CCAF), Alabama, United States of America
