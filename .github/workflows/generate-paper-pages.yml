@@ -1,0 +1,81 @@
+name: Generate per-paper pages
+on:
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  generate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Generate pages, papers index, and sitemap
+        run: |
+          python3 - <<'PY'
+          import html, json, os
+          BASE='https://kadjimonn-cell.github.io'
+          J='International Journal of Scientific Research in Computer Science, Engineering and Information Technology'
+          JA='Int. J. Sci. Res. Comput. Sci. Eng. Inform. Technol.'
+          P=[
+          (1,'AI-Augmented Identity Assurance in Critical Infrastructure: Mitigating Deepfake-Driven Social Engineering in Privileged Access Environments','','','10.5281/zenodo.20578293','paper-01-ai-augmented-identity-assurance-banner.png'),
+          (2,'Hybrid AI-Driven Framework for Adaptive Data Privacy: Integrating GDPR, CCPA, and Blockchain in Multi-Cloud Environments','Journal of Next-Generation Research 5.0','2026-02-18','10.5281/zenodo.18676158','banner05.jpg'),
+          (3,'AI-Driven Governance for Generative AI Systems in Enterprise Environments: A Framework for Risk, Compliance, and Resilience in Regulated Industries','','2025-12-30','10.5281/zenodo.18088455','banner02.jpg'),
+          (4,'AI-Enhanced Intrusion Detection and Response Systems for Critical Infrastructure Protection: A Systematic Review and Meta-Analysis','','2025-12-14','10.5281/zenodo.17938537','banner01.jpg'),
+          (5,'The Impact of AI and Machine Learning on the Future of Cybersecurity: A Systematic Review and Meta-Analysis of Emerging Trends',JA,'2025-12-13','10.32628/CSEIT2511111063','banner10.jpg'),
+          (6,'Blockchain Technology for Secure IoT Communication: A Comprehensive Review and Meta-Analysis',JA,'2025-12-11','10.32628/CSEIT2511111031','banner06.jpg'),
+          (7,'Zero Trust Security Models for Distributed Systems and Cloud Environments: A Systematic Review and Meta-Analysis',JA,'2025-12-09','10.32628/CSEIT2511111030','banner09.jpg'),
+          (8,'Quantum Computing Threats to Cryptographic Systems: A Comprehensive Review and Meta-Analysis',J,'2025-12-07','10.32628/CSEIT2511111029','banner04.jpg'),
+          (9,'Privacy-Preserving Machine Learning Using Federated Learning and Differential Privacy: A Systematic Review',J,'2025-12-05','10.32628/CSEIT2511111028','banner03.jpg'),
+          (10,'Hybrid Deep Learning Models for Multimodal Medical Image Classification Using Transfer Learning and Attention Mechanisms: A Systematic Review and Meta-Analysis',JA,'2025-12-02','10.32628/CSEIT2511111027','banner08.jpg'),
+          (11,'Securing the Digital Frontier: The Critical Role of Cybersecurity in the Era of Artificial Intelligence','International Journal of Artificial Intelligence, Data Science, and Machine Learning','2025-12-02','10.5281/zenodo.19438246','banner07.jpg'),
+          (12,'From Digital Divide to Inclusive Transformation: A Governance Framework for Ethical and Secure AI Adoption in U.S. Public Sector','Authorea Preprints','2025-11-03','10.22541/au.176219856.66225752/v1',''),
+          (13,'The Convergence of Artificial Intelligence and Cybersecurity: A Systematic Review of Current Trends and Future Directions',J,'2025-10-24','10.32628/CSEIT2511111026',''),
+          (14,'AI-Powered Threat Detection in Cybersecurity: A Systematic Review and Meta-Analysis of Machine Learning Approaches',JA,'2025-10-21','10.32628/CSEIT2511111025',''),
+          (15,'Artificial Intelligence in Cybersecurity: A Systematic Review and Meta-Analysis of Current Applications and Future Directions',J,'2025-10-18','10.32628/CSEIT2511111024',''),
+          (16,'Federated Learning for Privacy-Preserving AI: A Systematic Review and Meta-Analysis of Current Trends and Future Directions',J,'2025-10-15','10.32628/CSEIT2511111023',''),
+          (17,'Quantum Computing and Post-Quantum Cryptography: A Systematic Review and Meta-Analysis of Current Trends and Future Directions',J,'2025-10-12','10.32628/CSEIT2511111022',''),
+          (18,'Explainable Artificial Intelligence in Healthcare: A Systematic Review and Meta-Analysis of Current Trends and Future Directions',J,'2025-10-09','10.32628/CSEIT2511111021',''),
+          (19,'Blockchain Technology in Supply Chain Management: A Systematic Review and Meta-Analysis of Current Trends and Future Directions',J,'2025-10-06','10.32628/CSEIT2511111020',''),
+          (20,'Cybersecurity Threats and Mitigation Strategies in the Age of Artificial Intelligence: A Systematic Review and Meta-Analysis',J,'2025-10-03','10.32628/CSEIT2511111019',''),
+          (21,'AI Safety Challenge: Navigating Ethical Dilemmas in Autonomous Systems','TechRxiv','2025-09-24','10.36227/techrxiv.175868280.82225448/v1','AI_SAFETY_CHALLENGE_A_White_Paper_on_Navigating_Ethical_Dilemmas_in_Autonomous_Systems.png'),
+          ]
+          CSS='body{font-family:Georgia,serif;margin:0;color:#16233a;background:#f7f8fa;line-height:1.65}header,footer{background:#0b1f3a;color:#fff;padding:18px 24px}header a,footer a{color:#cfe0ff}main{max-width:860px;margin:auto;padding:36px 24px 56px}.kicker{font-family:Arial,sans-serif;letter-spacing:.12em;text-transform:uppercase;color:#52627d;font-size:.82rem}h1{font-size:2.1rem;line-height:1.2}img{width:100%;height:auto;border-radius:10px}.card{background:#fff;border:1px solid #dde3ec;border-radius:10px;padding:22px;margin:16px 0}.btn{display:inline-block;background:#0b1f3a;color:#fff!important;padding:11px 18px;border-radius:7px;text-decoration:none;font-family:Arial,sans-serif}nav{display:flex;gap:16px;flex-wrap:wrap;margin-top:28px;font-family:Arial,sans-serif}'
+          def esc(s): return html.escape(s,quote=True)
+          for n,title,venue,date,doi,banner in P:
+              slug=f'paper-{n:02d}'; url=f'{BASE}/papers/{slug}/'; year=date[:4] if date else ''
+              desc=esc(f"{title}, by Adjimon Kouatonou, MBA."+(f' {venue}.' if venue else '')+(f' {date}.' if date else '')+f' DOI {doi}.')
+              ld={'@context':'https://schema.org','@type':'ScholarlyArticle','headline':title,'author':{'@type':'Person','name':'Adjimon Kouatonou','sameAs':'https://orcid.org/0009-0005-5500-4919'},'identifier':f'https://doi.org/{doi}','url':url}
+              if date: ld['datePublished']=date
+              if venue: ld['isPartOf']={'@type':'Periodical','name':venue}
+              if banner: ld['image']=f'{BASE}/{banner}'
+              meta_date=f'<meta name="citation_publication_date" content="{date.replace(chr(45),chr(47))}">' if date else ''
+              og_img=f'<meta property="og:image" content="{BASE}/{banner}">' if banner else ''
+              img=f'<p><img src="/{banner}" alt="Banner for {esc(title)}"></p>' if banner else ''
+              venue_line=' · '.join(x for x in [f'<em>{esc(venue)}</em>' if venue else '',date] if x)
+              prev=f'<a href="/papers/paper-{n-1:02d}/">Previous paper</a>' if n>1 else ''
+              nxt=f'<a href="/papers/paper-{n+1:02d}/">Next paper</a>' if n<21 else ''
+              cite=f"Kouatonou, A. ({year}). <em>{esc(title)}</em>." if year else f"Kouatonou, A. <em>{esc(title)}</em>."
+              if venue: cite+=f' {esc(venue)}.'
+              cite+=f' https://doi.org/{doi}'
+              page=f'''<!doctype html>\n<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">\n<title>{esc(title)} | Adjimon Kouatonou</title>\n<meta name="description" content="{desc}">\n<meta name="robots" content="index,follow">\n<link rel="canonical" href="{url}">\n<meta property="og:type" content="article"><meta property="og:title" content="{esc(title)}"><meta property="og:description" content="{desc}"><meta property="og:url" content="{url}">{og_img}\n<meta name="citation_title" content="{esc(title)}"><meta name="citation_author" content="Kouatonou, Adjimon">{meta_date}<meta name="citation_doi" content="{doi}">\n<script type="application/ld+json">{json.dumps(ld)}</script>\n<style>{CSS}</style></head>\n<body><header><a href="/">Adjimon Kouatonou, MBA</a> · <a href="/papers/">All papers</a></header>\n<main><p class="kicker">Paper {n:02d} of 21</p><h1>{esc(title)}</h1>\n<p><strong>Author:</strong> Adjimon Kouatonou, MBA · <a href="https://orcid.org/0009-0005-5500-4919">ORCID 0009-0005-5500-4919</a></p>\n<p>{venue_line}</p>{img}\n<section class="card"><h2>About this paper</h2><p>Permanent landing page for this research paper in Adjimon Kouatonou's cybersecurity and AI security research hub. The full text is available from the publisher via the DOI below.</p>\n<p><strong>DOI:</strong> <a href="https://doi.org/{doi}">{doi}</a></p><p><a class="btn" href="https://doi.org/{doi}">Read the paper (DOI)</a></p>\n<h2>How to cite</h2><p>{cite}</p></section>\n<nav>{prev}<a href="/papers/">All 21 papers</a>{nxt}</nav></main>\n<footer>Adjimon Kouatonou · <a href="/sitemap.xml">Sitemap</a></footer></body></html>\n'''
+              os.makedirs(f'papers/{slug}',exist_ok=True)
+              open(f'papers/{slug}/index.html','w').write(page)
+          items=''.join(f'<article class="card"><p class="kicker">Paper {n:02d}</p><h2><a href="/papers/paper-{n:02d}/">{esc(t)}</a></h2><p>{esc(v)} {d}</p><p>DOI: <a href="https://doi.org/{doi}">{doi}</a></p></article>' for n,t,v,d,doi,b in P)
+          index=f'''<!doctype html>\n<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>All 21 Papers | Adjimon Kouatonou</title><meta name="description" content="All 21 research papers by Adjimon Kouatonou, MBA, each with its own page, DOI, and citation details."><meta name="robots" content="index,follow"><link rel="canonical" href="{BASE}/papers/"><meta property="og:type" content="website"><meta property="og:title" content="All 21 Papers | Adjimon Kouatonou"><meta property="og:url" content="{BASE}/papers/"><style>{CSS}</style></head><body><header><a href="/">Adjimon Kouatonou, MBA</a></header><main><p class="kicker">Publications</p><h1>All 21 Papers</h1><p>Each paper has a permanent page with citation details and a DOI link.</p>{items}<nav><a href="/">Research hub</a></nav></main><footer>Adjimon Kouatonou · <a href="/sitemap.xml">Sitemap</a></footer></body></html>\n'''
+          os.makedirs('papers',exist_ok=True); open('papers/index.html','w').write(index)
+          urls=[(BASE+'/', '2026-12-22','1.0'),(BASE+'/papers/','2026-12-22','0.9')]+[(f'{BASE}/papers/paper-{n:02d}/',d or '2026-12-22','0.8') for n,t,v,d,doi,b in P]
+          sm='<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'+''.join(f'  <url><loc>{u}</loc><lastmod>{lm}</lastmod><priority>{pr}</priority></url>\n' for u,lm,pr in urls)+'</urlset>\n'
+          open('sitemap.xml','w').write(sm)
+          home=open('index.html').read()
+          if 'id="per-paper-pages"' not in home:
+              block='<section id="per-paper-pages" style="max-width:860px;margin:32px auto;padding:0 24px;font-family:Georgia,serif"><h2>Browse papers individually</h2><p>Each of the 21 papers now has its own permanent page with citation details and DOI: <a href="/papers/">browse all 21 papers</a>.</p></section>'
+              home=home.replace('</body>',block+'</body>',1) if '</body>' in home else home+block
+              open('index.html','w').write(home)
+          print('generated',len(P),'paper pages')
+          PY
+      - name: Commit generated pages
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add papers sitemap.xml index.html
+          git diff --cached --quiet || git commit -m "Deploy per-paper pages, papers index, and sitemap"
+          git push
