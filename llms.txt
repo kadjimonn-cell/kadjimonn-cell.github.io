@@ -21,3 +21,5 @@ Papers: https://kadjimonn-cell.github.io/papers/ (21 numbered papers plus the un
 - MS Cybersecurity Studies, American Military University (AMU), West Virginia, United States of America, 2024
 - BS Computer Technology, American Military University (AMU), West Virginia, United States of America, 2023
 - AAS Transportation and Vehicle Maintenance, Community College of the Air Force (CCAF), Alabama, United States of America, 2022
+
+- Research Paper No. 22: The Permission the AI Invented: When an AI Agent Asks for Access It Was Never Given, a Helpful Human Says Yes, and the Company Opens the Door to Its Own Breach — Adjimon Kouatonou (2026). Hub: https://kadjimonn-cell.github.io/research-paper-22-permission/ DOI: https://doi.org/10.5281/zenodo.25639135 Colab: https://colab.research.google.com/drive/14o_LhatgcoIBnjvYorSuogsh6fiKIeFf
