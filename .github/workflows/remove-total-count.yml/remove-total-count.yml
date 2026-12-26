@@ -1,0 +1,72 @@
+name: Remove total paper count wording
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  clean:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Remove total-count wording everywhere
+        run: |
+          python3 - <<'PY'
+          import pathlib, re, sys
+          root = pathlib.Path('.')
+          patterns = [
+              (r'Each of the \d+ numbered papers', 'Each numbered paper'),
+              (r'All \d+ numbered research papers', 'All numbered research papers'),
+              (r'All \d+ numbered papers', 'All numbered papers'),
+              (r'All \d+ research papers', 'All research papers'),
+              (r'All \d+ Papers', 'All Papers'),
+              (r'All \d+ papers', 'All papers'),
+              (r'(PAPER \d+) OF \d+', r'\1'),
+              (r'(Paper \{[^}]+\}) of \d+', r'\1'),
+              (r'(Paper \d+) of \d+', r'\1'),
+              (r'\b\d+ numbered research papers\b', 'numbered research papers'),
+              (r'\b\d+ numbered papers\b', 'numbered papers'),
+              (r'\b(?:21|22) research papers\b', 'research papers'),
+              (r'\b(?:21|22) papers\b', 'papers'),
+              (r'research hub: numbered papers plus', 'research hub: a numbered paper series plus'),
+          ]
+          changed = []
+          for p in root.rglob('*'):
+              if not p.is_file() or '.git' in p.parts:
+                  continue
+              if p.name == 'remove-total-count.yml':
+                  continue
+              if p.suffix.lower() not in {'.html', '.md', '.txt', '.yml', '.yaml', '.xml', '.json'}:
+                  continue
+              text = p.read_text(encoding='utf-8', errors='ignore')
+              new = text
+              for pat, repl in patterns:
+                  new = re.sub(pat, repl, new)
+              if new != text:
+                  p.write_text(new, encoding='utf-8')
+                  changed.append(str(p))
+          print('Changed files:')
+          print('\n'.join(changed))
+          index = pathlib.Path('index.html').read_text(encoding='utf-8')
+          if not (0 <= index.find('No. 22') < index.find('No. 21')):
+              sys.exit('No. 22 is not first on the homepage')
+          print('Verified: No. 22 appears before No. 21 on the homepage')
+          bad = re.compile(r'\b(?:21|22) (?:numbered )?(?:research )?papers\b|All (?:21|22)\b|PAPER \d+ OF \d+')
+          leftovers = []
+          for p in root.rglob('*'):
+              if p.is_file() and '.git' not in p.parts and p.name != 'remove-total-count.yml' and p.suffix.lower() in {'.html', '.md', '.txt', '.yml', '.yaml', '.xml', '.json'}:
+                  if bad.search(p.read_text(encoding='utf-8', errors='ignore')):
+                      leftovers.append(str(p))
+          if leftovers:
+              sys.exit('Total-count wording remains in: ' + ', '.join(leftovers))
+          print('Verified: no total-count wording remains')
+          PY
+      - name: Commit changes
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A
+          git diff --cached --quiet || git commit -m "Remove total research paper count wording"
+          git push
