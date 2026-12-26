@@ -50,9 +50,9 @@ jobs:
           print('Changed files:')
           print('\n'.join(changed))
           index = pathlib.Path('index.html').read_text(encoding='utf-8')
-          if not (0 <= index.find('No. 22') < index.find('No. 21')):
-              sys.exit('No. 22 is not first on the homepage')
-          print('Verified: No. 22 appears before No. 21 on the homepage')
+          if not (0 <= index.find('No22') < index.find('No21')):
+              sys.exit('No22 is not first on the homepage')
+          print('Verified: No22 appears before No21 on the homepage')
           bad = re.compile(r'\b(?:21|22) (?:numbered )?(?:research )?papers\b|All (?:21|22)\b|PAPER \d+ OF \d+')
           leftovers = []
           for p in root.rglob('*'):
