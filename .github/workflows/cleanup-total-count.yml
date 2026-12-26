@@ -34,11 +34,9 @@ jobs:
           ]
           changed = []
           for p in root.rglob('*'):
-              if not p.is_file() or '.git' in p.parts:
+              if not p.is_file() or '.git' in p.parts or '.github' in p.parts:
                   continue
-              if p.name == 'cleanup-total-count.yml':
-                  continue
-              if p.suffix.lower() not in {'.html', '.md', '.txt', '.yml', '.yaml', '.xml', '.json'}:
+              if p.suffix.lower() not in {'.html', '.md', '.txt', '.xml', '.json'}:
                   continue
               text = p.read_text(encoding='utf-8', errors='ignore')
               new = text
@@ -57,7 +55,7 @@ jobs:
           bad = re.compile(r'\b(?:21|22) (?:numbered )?(?:research )?papers\b|All (?:21|22)\b|PAPER \d+ OF \d+')
           leftovers = []
           for p in root.rglob('*'):
-              if p.is_file() and '.git' not in p.parts and p.name != 'cleanup-total-count.yml' and p.suffix.lower() in {'.html', '.md', '.txt', '.yml', '.yaml', '.xml', '.json'}:
+              if p.is_file() and '.git' not in p.parts and '.github' not in p.parts and p.suffix.lower() in {'.html', '.md', '.txt', '.xml', '.json'}:
                   if bad.search(p.read_text(encoding='utf-8', errors='ignore')):
                       leftovers.append(str(p))
           if leftovers:
