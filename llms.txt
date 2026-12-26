@@ -11,7 +11,7 @@ Google Scholar: https://scholar.google.com/citations?hl=en&user=yf0qPNsAAAAJ
 Zenodo: https://zenodo.org/search?q=creators.orcid%3A%220009-0005-5500-4919%22
 Medium: https://medium.com/@adjimonkouatonou
 Academia.edu: https://mercy.academia.edu/AdjimonKouatonou
-Papers: https://kadjimonn-cell.github.io/papers/ (21 numbered papers plus the unnumbered AI Safety Challenge paper) Latest paper (No. 21): Your Boss Was Never on the Call: How AI Deepfake Meetings Can Empty a Company Account, and How One Verification Rule Stops the Payment — https://kadjimonn-cell.github.io/research-paper-21-boss/ — DOI: https://doi.org/10.5281/zenodo.25579169 — Medium: https://medium.com/@adjimonkouatonou/your-boss-was-never-on-the-call-05885079a858 — Academia.edu: https://www.academia.edu/184757133/Your_Boss_Was_Never_on_the_Call_How_AI_Deepfake_Meetings_Can_Empty_a_Company_Account_and_How_One_Verification_Rule_Stops_the_Payment
+Papers: https://kadjimonn-cell.github.io/papers/ (numbered papers plus the unnumbered AI Safety Challenge paper) Latest paper (No. 21): Your Boss Was Never on the Call: How AI Deepfake Meetings Can Empty a Company Account, and How One Verification Rule Stops the Payment — https://kadjimonn-cell.github.io/research-paper-21-boss/ — DOI: https://doi.org/10.5281/zenodo.25579169 — Medium: https://medium.com/@adjimonkouatonou/your-boss-was-never-on-the-call-05885079a858 — Academia.edu: https://www.academia.edu/184757133/Your_Boss_Was_Never_on_the_Call_How_AI_Deepfake_Meetings_Can_Empty_a_Company_Account_and_How_One_Verification_Rule_Stops_the_Payment
 
 ## Education
 
